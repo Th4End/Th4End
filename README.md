@@ -36,7 +36,7 @@ eliazid@th4end:~$ cat about.json
   </tr>
   <tr>
     <td align="right"><code>ops</code></td>
-    <td><img src="https://skillicons.dev/icons?i=docker,git,github,gitlab,vercel,gcp,postman&theme=dark" alt="ops" /></td>
+    <td><img src="https://skillicons.dev/icons?i=docker,kubernetes,terraform,git,github,gitlab,vercel,gcp,postman&theme=dark" alt="ops" /></td>
   </tr>
   <tr>
     <td align="right"><code>shell</code></td>
@@ -53,6 +53,11 @@ eliazid@th4end:~$ cat about.json
   <img src="https://streak-stats.demolab.com?user=Th4End&theme=dracula&hide_border=true&background=282a36&locale=fr" height="170" alt="streak" />
   <br/>
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=Th4End&bg_color=282a36&color=bd93f9&line=ff79c6&point=50fa7b&area=true&area_color=bd93f9&hide_border=true&radius=8" width="100%" alt="activity graph" />
+  <br/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Th4End/Th4End/output/github-snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/Th4End/Th4End/output/github-snake.svg" width="100%" alt="snake" />
+  </picture>
 </div>
 
 <h3 align="center">⟨ ping ⟩</h3>
