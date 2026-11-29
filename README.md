@@ -1,100 +1,68 @@
-<h1 align="center">Hey, moi c'est Eliazid 👋</h1>
-
-###
-<div align="center">
-  <strong>Languages & Tools:</strong><br/>
-  <img src="https://skillicons.dev/icons?i=python" height="50" alt="python logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=js" height="50" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=ts" height="50" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=cs" height="50" alt="c# logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=java" height="50" alt="java logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=php" height="50" alt="php logo"  />
-  <img src="https://skillicons.dev/icons?i=react" height="50" alt="react logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=angular" height="50" alt="angular logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=tailwind" height="50" alt="tailwindcss logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=bootstrap" height="50" alt="bootstrap logo"  />
-  <img src="https://skillicons.dev/icons?i=css" height="50" alt="css logo"  />
-  <img src="https://skillicons.dev/icons?i=sass" height="50" alt="sass logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=nodejs" height="50" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=express" height="50" alt="expressjs logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=fastapi" height="50" alt="fastapi logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=flask" height="50" alt="flask logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=django" height="50" alt="django logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=spring" height="50" alt="spring boot logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=dotnet" height="50" alt=".net logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=laravel" height="50" alt="laravel logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=symfony" height="50" alt="symfony logo"  />
-  <img src="https://skillicons.dev/icons?i=flutter" height="50" alt="flutter logo"  />
-  <img src="https://skillicons.dev/icons?i=gulp" height="50"
-  alt="gulp logo" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=pytorch" height="50" alt="pytorch logo"  />
-  <img src="https://skillicons.dev/icons?i=postgresql" height="50" alt="postgresql logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=mysql" height="50" alt="mysql logo"  />
-  <img src="https://skillicons.dev/icons?i=docker" height="50" alt="docker logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=github" height="50" alt="github logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=gitlab" height="50" alt="gitlab logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=git" height="50" alt="git logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=postman" height="50" alt="postman logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=powershell" height="50" alt="powershell logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=debian" height="50" alt="debian logo"  />
-  <img src="https://skillicons.dev/icons?i=ubuntu" height="50" alt="ubuntu logo"  />
-  <img src="https://skillicons.dev/icons?i=kali" height="50" alt="kali logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=vercel" height="50" alt="vercel logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=gcp" height="50" alt="render logo"  />
-  <img src="https://skillicons.dev/icons?i=supabase" height="50" alt="supabase logo"  />
-</div>
-
-###
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:282a36,50:44475a,100:bd93f9&height=220&section=header&text=Th4End&fontSize=80&fontColor=f8f8f2&animation=twinkling&stroke=bd93f9&strokeWidth=1&desc=Eliazid%20Boulaamail&descAlignY=72&descSize=20" width="100%" alt="header" />
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/eliazid-boulaamail/" target="_blank"><img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="50" alt="linkedin logo"/></a>
-  <a href="https://discord.com/users/646833284650893316" target="_blank"><img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="50" alt="discord logo"/></a>
-  <a href="https://dev.to/theend" target="_blank"><img src="https://img.shields.io/static/v1?message=dev.to&logo=dev.to&label=&color=0A0A0A&logoColor=white&labelColor=&style=for-the-badge" height="50" alt="devto logo"/></a>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=50FA7B&center=true&vCenter=true&width=600&lines=%24+whoami;Hey%2C+moi+c'est+Eliazid+%F0%9F%91%8B;Full-stack+%E2%80%A2+Backend+%E2%80%A2+Linux;%24+sudo+make+it+work" alt="typing" /></a>
 </div>
 
-###
+```bash
+eliazid@th4end:~$ cat about.json
+{
+  "name":     "Eliazid",
+  "alias":    "Th4End",
+  "langs":    ["Python", "TypeScript", "C#", "Java", "PHP"],
+  "os":       ["Debian", "Ubuntu", "Kali"],
+  "status":   "toujours en train de build quelque chose 🛠️"
+}
+```
+
+<h3 align="center">⟨ stack ⟩</h3>
+
+<table align="center">
+  <tr>
+    <td align="right"><code>lang</code></td>
+    <td><img src="https://skillicons.dev/icons?i=python,js,ts,cs,java,php&theme=dark" alt="languages" /></td>
+  </tr>
+  <tr>
+    <td align="right"><code>front</code></td>
+    <td><img src="https://skillicons.dev/icons?i=react,angular,flutter,tailwind,bootstrap,css,sass,gulp&theme=dark" alt="frontend" /></td>
+  </tr>
+  <tr>
+    <td align="right"><code>back</code></td>
+    <td><img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,flask,django,spring,dotnet,laravel,symfony&theme=dark" alt="backend" /></td>
+  </tr>
+  <tr>
+    <td align="right"><code>data / ml</code></td>
+    <td><img src="https://skillicons.dev/icons?i=postgresql,mysql,supabase,pytorch&theme=dark" alt="data" /></td>
+  </tr>
+  <tr>
+    <td align="right"><code>ops</code></td>
+    <td><img src="https://skillicons.dev/icons?i=docker,git,github,gitlab,vercel,gcp,postman&theme=dark" alt="ops" /></td>
+  </tr>
+  <tr>
+    <td align="right"><code>shell</code></td>
+    <td><img src="https://skillicons.dev/icons?i=debian,ubuntu,kali,powershell&theme=dark" alt="os" /></td>
+  </tr>
+</table>
+
+<h3 align="center">⟨ stats ⟩</h3>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=Th4End&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5&order=3" height="200" alt="streak graph"  />
+  <img src="https://github-readme-stats.vercel.app/api?username=Th4End&show_icons=true&theme=dracula&hide_border=true&bg_color=282a36&cache_seconds=7200" height="170" alt="stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Th4End&layout=compact&theme=dracula&hide_border=true&bg_color=282a36" height="170" alt="top languages" />
+  <br/>
+  <img src="https://streak-stats.demolab.com?user=Th4End&theme=dracula&hide_border=true&background=282a36&locale=fr" height="170" alt="streak" />
+  <br/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Th4End&bg_color=282a36&color=bd93f9&line=ff79c6&point=50fa7b&area=true&area_color=bd93f9&hide_border=true&radius=8" width="100%" alt="activity graph" />
 </div>
 
-###
+<h3 align="center">⟨ ping ⟩</h3>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Th4End&show_icons=true&theme=dracula&hide_border=false&cache_seconds=7200" height="200" alt="stats graph" />
-  <img height="200" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Th4End&layout=compact&theme=dracula&hide_border=true" />
+  <a href="https://www.linkedin.com/in/eliazid-boulaamail/"><img src="https://img.shields.io/badge/linkedin-282a36?style=for-the-badge&logo=linkedin&logoColor=bd93f9" alt="LinkedIn" /></a>
+  <a href="https://discord.com/users/646833284650893316"><img src="https://img.shields.io/badge/discord-282a36?style=for-the-badge&logo=discord&logoColor=bd93f9" alt="Discord" /></a>
+  <a href="https://dev.to/theend"><img src="https://img.shields.io/badge/dev.to-282a36?style=for-the-badge&logo=devdotto&logoColor=bd93f9" alt="dev.to" /></a>
+  <br/><br/>
+  <img src="https://komarev.com/ghpvc/?username=Th4End&color=bd93f9&style=flat-square&label=visiteurs" alt="visitors" />
 </div>
 
-###
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Th4End&radius=16&theme=dracula&area=true&order=5" height="200" alt="activity-graph graph"  />
-</div>
-
-###
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:bd93f9,100:282a36&height=100&section=footer" width="100%" alt="footer" />
